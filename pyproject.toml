@@ -1,0 +1,20 @@
+[project]
+name = "doi2citation"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Alex Henderson", email = "alex.henderson@manchester.ac.uk" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "crossref-commons>=0.0.7",
+    "jupyter>=1.1.1",
+]
+
+[project.scripts]
+doi2citation = "doi2citation:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
