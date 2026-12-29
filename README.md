@@ -1,0 +1,79 @@
+# doi2citation
+
+A Python project for converting DOI identifiers to citation information using CrossRef API.
+
+## Project Setup
+
+This project is managed with **uv** and uses Python 3.11+.
+
+### Dependencies
+
+- **crossref-commons**: For DOI and CrossRef API integration
+- **jupyter**: For interactive notebook support (JupyterLab, Jupyter Notebook)
+- **ipykernel**: For Jupyter kernel support
+- **ipywidgets**: For interactive widgets in notebooks
+
+### Virtual Environment
+
+The virtual environment is located in `.venv/` and is managed by uv.
+
+To activate the virtual environment:
+
+**Windows (PowerShell):**
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+**Windows (Command Prompt):**
+```cmd
+.venv\Scripts\activate.bat
+```
+
+**macOS/Linux:**
+```bash
+source .venv/bin/activate
+```
+
+### Running Jupyter
+
+To start the Jupyter notebook server:
+
+```bash
+jupyter notebook
+```
+
+Or to use JupyterLab:
+
+```bash
+jupyter lab
+```
+
+### Installing/Managing Packages
+
+To add a new package:
+
+```bash
+uv add package_name
+```
+
+To install all dependencies:
+
+```bash
+uv sync
+```
+
+### Project Structure
+
+```
+├── src/
+│   └── doi2citation/
+│       └── __init__.py
+├── .venv/              # Virtual environment (managed by uv)
+├── pyproject.toml      # Project configuration
+├── uv.lock            # Locked dependency versions
+└── README.md          # This file
+```
+
+## Usage
+
+[Add usage examples here]
