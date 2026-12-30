@@ -13,7 +13,10 @@ dependencies = [
 ]
 
 [project.scripts]
-doi2citation = "doi2citation:main"
+doi2citation = "doi2citation:cli"
+
+[project.gui-scripts]
+doi2citation-gui = "doi2citation.gui:run"
 
 [build-system]
 requires = ["uv_build>=0.12.5,<0.13.0"]

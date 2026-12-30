@@ -17,12 +17,7 @@ def get_doi_metadata(doi):
     Returns:
         dict: The metadata for the DOI
     """
-    try:
-        metadata = retrieval.get_publication_as_json(doi)
-        return metadata
-    except Exception as e:
-        print(f"Error retrieving DOI {doi}: {e}")
-        return None
+    return retrieval.get_publication_as_json(doi)
 
 
 def get_citation(doi):
@@ -67,7 +62,7 @@ def get_citation(doi):
         return citation
 
 
-def main(doi: str | None = None) -> None:
+def main(doi: str | None = None) -> str:
     if doi is None:
         parser = argparse.ArgumentParser(description="Generate a citation from a DOI.")
         parser.add_argument("doi", help="DOI identifier or URL")
@@ -75,9 +70,13 @@ def main(doi: str | None = None) -> None:
 
     try:
         citation = get_citation(doi)
-        print(citation)
+        if citation is None:
+            raise ValueError("No metadata returned")
     except Exception as e:
-        print(f"Error retrieving DOI {doi}: {e}")
+        citation = f"Error retrieving DOI {doi}: {e}"
+
+    print(citation)
+    return citation
 
 
 if __name__ == "__main__":

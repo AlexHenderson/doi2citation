@@ -76,6 +76,15 @@ uv sync
 
 ## Usage
 
+Launch the desktop GUI with:
+
+```bash
+doi2citation-gui
+```
+
+Enter a DOI and select **Generate citation**. The result appears in the citation field.
+The GUI requires Tkinter, which is included with most Python installations.
+
 Pass a DOI or DOI URL on the command line:
 
 ```bash

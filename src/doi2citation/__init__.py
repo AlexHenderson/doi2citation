@@ -1,4 +1,8 @@
-def main(doi: str | None = None) -> None:
+def main(doi: str | None = None) -> str:
     from .doi2citation import main as citation_main
 
-    citation_main(doi)
+    return citation_main(doi)
+
+
+def cli() -> None:
+    main()
