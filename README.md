@@ -76,4 +76,20 @@ uv sync
 
 ## Usage
 
-[Add usage examples here]
+Pass a DOI or DOI URL on the command line:
+
+```bash
+doi2citation "https://doi.org/10.1002/sia.5065"
+```
+
+Or call `main` from Python:
+
+```python
+from doi2citation import main
+
+main("https://doi.org/10.1002/sia.5065")
+```
+
+### Tests
+
+Run the test suite with `uv run pytest`.
