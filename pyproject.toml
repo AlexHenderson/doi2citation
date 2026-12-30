@@ -1,7 +1,7 @@
 [project]
 name = "doi2citation"
 version = "0.1.0"
-description = "Add your description here"
+description = "A Python project for converting DOI identifiers to citation information using CrossRef API."
 readme = "README.md"
 authors = [
     { name = "Alex Henderson", email = "alex.henderson@manchester.ac.uk" }
