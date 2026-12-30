@@ -2,6 +2,8 @@
 name = "doi2citation"
 version = "0.1.0"
 description = "A Python project for converting DOI identifiers to citation information using CrossRef API."
+license = "MIT"
+license-files = ["LICENSE"]
 readme = "README.md"
 authors = [
     { name = "Alex Henderson", email = "alex.henderson@manchester.ac.uk" }
@@ -11,6 +13,9 @@ dependencies = [
     "crossref-commons>=0.0.7",
     "jupyter>=1.1.1",
 ]
+
+[project.urls]
+Repository = "https://github.com/AlexHenderson/doi2citation"
 
 [project.scripts]
 doi2citation = "doi2citation:cli"

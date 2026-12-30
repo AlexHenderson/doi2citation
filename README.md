@@ -84,6 +84,7 @@ doi2citation-gui
 
 Enter a DOI and select **Generate citation**. The result appears in the citation field.
 The GUI requires Tkinter, which is included with most Python installations.
+Select **About** (or press F1) to view application and license information.
 
 ### Standalone Windows executable
 
@@ -92,7 +93,7 @@ On Windows, build a single-file executable with:
 ```powershell
 uv sync
 New-Item -ItemType Directory -Force build
-uv run pyinstaller --onefile --windowed --name doi2citation-gui --specpath build scripts\gui_launcher.py
+uv run pyinstaller --noconfirm --onefile --windowed --name doi2citation-gui --specpath build --copy-metadata doi2citation --add-data "..\LICENSE;." scripts\gui_launcher.py
 ```
 
 The executable is created at `dist\doi2citation-gui.exe`. It does not require
